@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="property_image">Property image</string>
+    <string name="property_map">Property Map</string>
+    <string name="add_marker">Click to Add Marker</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="app_name">M.App_Thura</string>
+    <string name="select_governorate">Select Governorate</string>
+    <string name="logout">Logout</string>
+    <string name="app_logo">App Logo</string>
+    <string name="map_description">Map Description</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">
+    </string>
+
+    <string-array name="oman_governorates">
+        <item>Muscat</item>
+        <item>Dhofar</item>
+        <item>Musandam</item>
+        <item>Al Buraimi</item>
+        <item>Ad Dakhiliyah</item>
+        <item>North Al Batinah</item>
+        <item>South Al Batinah</item>
+        <item>North Ash Sharqiyah</item>
+        <item>South Ash Sharqiyah</item>
+        <item>Ad Dhahirah</item>
+        <item>Al Wusta</item>
+    </string-array>
+
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="title_activity_oman_map">OmanMapActivity</string>
+</resources>
